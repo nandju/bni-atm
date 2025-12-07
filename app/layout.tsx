@@ -9,25 +9,25 @@ const _poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: 'Hero Landing Page - Start Building',
-  description: 'A stunning hero section template with animated floating lines background',
-  generator: 'v0.app',
+  title: 'BNI - Interface de Borne Interactive',
+  description: "Écran d’accueil moderne et épuré conçu pour l'expérience client sur borne tactile.",
+  generator: 'BNI-UI-System',
   icons: {
     icon: [
       {
-        url: '/icon-light-32x32.png',
+        url: '/logo_bni.jpg',
         media: '(prefers-color-scheme: light)',
       },
       {
-        url: '/icon-dark-32x32.png',
+        url: '/logo_bni.jpg',
         media: '(prefers-color-scheme: dark)',
       },
       {
-        url: '/icon.svg',
+        url: '/logo_bni.jpg',
         type: 'image/svg+xml',
       },
     ],
-    apple: '/apple-icon.png',
+    apple: '/logo_bni.jpg',
   },
 }
 
